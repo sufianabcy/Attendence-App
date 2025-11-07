@@ -1,0 +1,23 @@
+[
+  { "courseId": "C101", "studentId": "S1001" },
+  { "courseId": "C101", "studentId": "S1002" },
+  { "courseId": "C101", "studentId": "S1003" },
+  { "courseId": "C102", "studentId": "S1001" },
+  { "courseId": "C102", "studentId": "S1004" },
+  { "courseId": "C103", "studentId": "S1002" },
+  { "courseId": "C103", "studentId": "S1003" },
+  { "courseId": "C103", "studentId": "S1005" },
+  { "courseId": "C104", "studentId": "S1001" },
+  { "courseId": "C104", "studentId": "S1002" },
+  { "courseId": "C104", "studentId": "S1003" },
+  { "courseId": "C104", "studentId": "S1004" },
+  { "courseId": "C104", "studentId": "S1005" },
+  { "courseId": "C105", "studentId": "S1006" },
+  { "courseId": "C105", "studentId": "S1007" },
+  { "courseId": "C105", "studentId": "S1001" },
+  { "courseId": "C106", "studentId": "S1008" },
+  { "courseId": "C106", "studentId": "S1002" },
+  { "courseId": "C107", "studentId": "S1003" },
+  { "courseId": "C107", "studentId": "S1009" },
+  { "courseId": "C107", "studentId": "S1010" }
+]

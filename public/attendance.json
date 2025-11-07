@@ -1,0 +1,54 @@
+[
+  { "sessionId": "S001", "studentId": "S1001", "status": "Present" },
+  { "sessionId": "S001", "studentId": "S1002", "status": "Late" },
+  { "sessionId": "S001", "studentId": "S1003", "status": "Present" },
+  { "sessionId": "S001", "studentId": "S1004", "status": "Absent" },
+  { "sessionId": "S001", "studentId": "S1005", "status": "Present" },
+
+  { "sessionId": "S002", "studentId": "S1001", "status": "Present" },
+  { "sessionId": "S002", "studentId": "S1002", "status": "Present" },
+  { "sessionId": "S002", "studentId": "S1003", "status": "Excused" },
+  { "sessionId": "S002", "studentId": "S1004", "status": "Absent" },
+  { "sessionId": "S002", "studentId": "S1005", "status": "Late" },
+
+  { "sessionId": "S003", "studentId": "S1001", "status": "Late" },
+  { "sessionId": "S003", "studentId": "S1002", "status": "Absent" },
+  { "sessionId": "S003", "studentId": "S1003", "status": "Present" },
+
+  { "sessionId": "S004", "studentId": "S1001", "status": "Present" },
+  { "sessionId": "S004", "studentId": "S1004", "status": "Present" },
+
+  { "sessionId": "S005", "studentId": "S1001", "status": "Absent" },
+  { "sessionId": "S005", "studentId": "S1004", "status": "Late" },
+
+  { "sessionId": "S006", "studentId": "S1002", "status": "Present" },
+  { "sessionId": "S006", "studentId": "S1003", "status": "Present" },
+  { "sessionId": "S006", "studentId": "S1005", "status": "Present" },
+
+  { "sessionId": "S007", "studentId": "S1002", "status": "Absent" },
+  { "sessionId": "S007", "studentId": "S1003", "status": "Late" },
+
+  { "sessionId": "S008", "studentId": "S1001", "status": "Present" },
+  { "sessionId": "S008", "studentId": "S1002", "status": "Present" },
+
+  { "sessionId": "S009", "studentId": "S1001", "status": "Excused" },
+  { "sessionId": "S009", "studentId": "S1002", "status": "Present" },
+
+  { "sessionId": "S010", "studentId": "S1006", "status": "Present" },
+  { "sessionId": "S010", "studentId": "S1007", "status": "Absent" },
+  { "sessionId": "S010", "studentId": "S1001", "status": "Present" },
+
+  { "sessionId": "S011", "studentId": "S1006", "status": "Late" },
+  { "sessionId": "S011", "studentId": "S1007", "status": "Present" },
+
+  { "sessionId": "S012", "studentId": "S1008", "status": "Present" },
+  { "sessionId": "S012", "studentId": "S1002", "status": "Absent" },
+
+  { "sessionId": "S013", "studentId": "S1003", "status": "Present" },
+  { "sessionId": "S013", "studentId": "S1009", "status": "Present" },
+  { "sessionId": "S013", "studentId": "S1010", "status": "Absent" },
+
+  { "sessionId": "S014", "studentId": "S1003", "status": "Late" },
+  { "sessionId": "S014", "studentId": "S1009", "status": "Excused" },
+  { "sessionId": "S014", "studentId": "S1010", "status": "Present" }
+]

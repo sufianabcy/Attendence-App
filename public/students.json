@@ -1,0 +1,12 @@
+[
+  { "id": "S1001", "name": "Aman Kumar", "roll": "20BCS001" },
+  { "id": "S1002", "name": "Bhavna Reddy", "roll": "20BCS002" },
+  { "id": "S1003", "name": "Chirag Patel", "roll": "20BCS003" },
+  { "id": "S1004", "name": "Deepa Nair", "roll": "20BCS004" },
+  { "id": "S1005", "name": "Esha Gupta", "roll": "20BCS005" },
+  { "id": "S1006", "name": "Farhan Khan", "roll": "20BCS006" },
+  { "id": "S1007", "name": "Gita Sharma", "roll": "20BCS007" },
+  { "id": "S1008", "name": "Harsh Verma", "roll": "20BCS008" },
+  { "id": "S1009", "name": "Ila Thomas", "roll": "20BCS009" },
+  { "id": "S1010", "name": "Jatin Rao", "roll": "20BCS010" }
+]
